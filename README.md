@@ -8,7 +8,9 @@ Lane 0 and lane 1 are complete. Lane 6 captions are measured. Lane 7 local trans
 
 ## Caption coverage
 
-Measured on 2026-12-30 across 354 Deadlock uploads. 115 uploads have usable English auto captions and 239 have no captions (228 `no-track`, 11 `live-chat-only`). By kind: 92 of 282 videos, 18 of 53 shorts, 5 of 19 streams. By modded state: 3 of 5 modded uploads, 112 of 349 unmodded uploads. Caption text is split into 120,038 time segments. Only English auto track text is stored.
+Measured on 2026-12-30 across 354 Deadlock uploads. 115 uploads have usable English auto captions and 239 have no captions (228 `no-track`, 11 `live-chat-only`). By kind: 92 of 282 videos, 18 of 53 shorts, 5 of 19 streams. By modded state: 3 of 5 modded uploads, 112 of 349 unmodded uploads. Caption text is split into 54,137 merged time segments. Only English auto track text is stored.
+
+Coverage details: [lane 6 captions](reports/lane-6-youtube-captions.md). Transcription details: [lane 7 local transcription](reports/lane-7-local-transcription.md).
 
 ## Layout
 

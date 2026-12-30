@@ -13,6 +13,7 @@
 | E7 | observed evidence | `probes/T-THALIA-0001/build-captions-segments.js` |
 | E8 | observed evidence | `probes/T-THALIA-0001/captions-segments.jsonl` |
 | E9 | observed evidence | `probes/T-THALIA-0001/transcribe-lane7.py` |
+| E10 | observed evidence | `probes/T-THALIA-0001/merge-caption-segments.js` |
 
 ## Result
 
@@ -24,13 +25,15 @@
 - Auto-track captions: 115 [E1].
 - Manual-track captions: 0 [E1].
 - English captions: 115 [E1].
-- Caption characters total: 3,001,331 [E1].
+- Caption characters total after merge deduplication: 2,993,064 [E1].
 - No-track rows: 228 [E1].
 - Live-chat-only rows: 11 [E1].
 - Caption rows with time segments: 115 [E1].
-- Caption segments total: 120,038 [E1].
+- Caption segments before event merge: 120,038 [E1].
+- Caption segments total after event merge: 54,137 [E1].
+- Overlapping event merges removed: 65,901 [E1].
 - Earliest Deadlock upload: `5gvx3CDutJY`, date 2024-08-23, status `no-captions`, reason `live-chat-only` [E2].
-- Earliest Deadlock upload with usable captions: `_wDXSn1EBA8`, date 2024-08-31, title `a dubious little creachure`, auto track, 116 characters, 4 segments [E2].
+- Earliest Deadlock upload with usable captions: `_wDXSn1EBA8`, date 2024-08-31, title `a dubious little creachure`, auto track, 116 characters, 2 segments [E2].
 
 ## Coverage score by kind and modded
 
@@ -56,10 +59,13 @@ No scoring uses upload date range [E1].
 ## Time segments
 
 Every usable caption row holds a `caption_segments` array with `start_ms`, `end_ms`, `start` and `text` [E1].
-The segments come from json3 caption events in published order [E5].
+I merged overlapping json3 events by time and text order [E10].
+
+The merge removed repeated boundary words and duplicate lines [E10].
+The merged corpus holds 54,137 segments with 65,901 overlapping events removed [E1].
 
 A coaching line can point at a minute instead of a whole video [E1].
-The earliest captioned upload has 4 segments [E2].
+The earliest captioned upload has 2 merged segments [E2].
 
 ## Other languages
 
@@ -79,7 +85,7 @@ I retried rate-limited rows with a visitor token [E6].
 
 I refetched every usable row and checked segment counts [E8].
 I rebuilt the summary with coverage scores by kind and modded state [E7].
-No local transcription ran in lane 6 [E5].
+I merged overlapping json3 events by time and text order [E10].
 
 Live-chat-only rows stay `no-captions` with reason `live-chat-only` [E3].
 No-track rows stay `no-captions` with reason `no-track` [E3].
