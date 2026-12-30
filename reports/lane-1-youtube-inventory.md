@@ -65,4 +65,5 @@ The two rows wait for a visible owner export [E6].
 ## Prose gate
 
 The family prose gate ran on the lane report [E5].
+The gate state is pass [E5].
 Findings count: 0 [E5].
