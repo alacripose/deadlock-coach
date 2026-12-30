@@ -23,23 +23,24 @@
 | E17 | observed evidence | `F:/Documents/civilians/contracts/development_contract.md` rev 1.2 digest `blake3:ac4a8497980eeeb4cd2729784f65b8a3853363dd39731a3986c92a2a97ec6c81` |
 | E18 | observed evidence | `probes/T-THALIA-0001/lane7-work/transcripts-batch4.jsonl` |
 | E19 | observed evidence | `probes/T-THALIA-0001/lane7-work/transcripts-batch5.jsonl` |
+| E20 | observed evidence | `probes/T-THALIA-0001/lane7-work/transcripts-batch6.jsonl` |
 
 ## Result
 
 - Contract: `F:/Documents/civilians/contracts/development_contract.md` rev 1.2 `blake3:ac4a8497980eeeb4cd2729784f65b8a3853363dd39731a3986c92a2a97ec6c81` [E17].
-- Batches: five sequential batches of 20 [E1].
-- Uploads transcribed: 100 of 100 [E1].
+- Batches: six sequential batches of 20 [E1].
+- Uploads transcribed: 120 of 120 [E1].
 - Skipped uploads: 0 [E1].
 - Transcription errors: 0 [E1].
-- Audio hours total: 299.8502 [E1].
-- Transcription wall time total: 92.36 minutes [E1].
-- Minutes per audio hour: 0.308 [E1].
-- Realtime factor: 194.8 times audio speed [E1].
-- Download time total: 95.09 minutes [E1].
-- Total wall time with download: 187.44 minutes [E1].
-- Transcript segments total: 35,948 [E1].
-- Transcript characters total after checked glossary corrections: 1,161,866 [E1].
-- Checked glossary corrections: 60 across 28 uploads [E1].
+- Audio hours total: 324.8062 [E1].
+- Transcription wall time total: 100.71 minutes [E1].
+- Minutes per audio hour: 0.310 [E1].
+- Realtime factor: 193.5 times audio speed [E1].
+- Download time total: 100.82 minutes [E1].
+- Total wall time with download: 201.53 minutes [E1].
+- Transcript segments total: 39,530 [E1].
+- Transcript characters total after checked glossary corrections: 1,273,861 [E1].
+- Checked glossary corrections: 112 across 37 uploads [E1].
 - Per-upload rate range: 0.161 to 1.751 minutes per audio hour [E1].
 - Model: `tiny.en` on CPU int8 with 16 threads [E1].
 - Chunk size: 900 seconds [E1].
@@ -54,11 +55,12 @@
 | 3 | 20 | 106.1959 | 1845.479 | 0.290 | 2367.298 | 4212.777 | 11,138 | 362,291 | 0 | 0 |
 | 4 | 20 | 22.3476 | 384.936 | 0.287 | 327.406 | 712.342 | 2,196 | 70,775 | 0 | 0 |
 | 5 | 20 | 86.2156 | 1814.525 | 0.351 | 1791.122 | 3605.647 | 13,588 | 435,280 | 0 | 0 |
-| Total | 100 | 299.8502 | 5541.381 | 0.308 | 5705.289 | 11246.670 | 35,948 | 1,161,866 | 0 | 0 |
+| 6 | 20 | 24.9560 | 500.970 | 0.335 | 344.201 | 845.171 | 3,582 | 112,016 | 0 | 0 |
+| Total | 120 | 324.8062 | 6042.351 | 0.310 | 6049.490 | 12091.841 | 39,530 | 1,273,861 | 0 | 0 |
 
-Batch 5 ran at 0.351 minutes per audio hour [E1].
-Batch 5 transcribed 86.2156 audio hours in 30.24 minutes [E1].
-The running total is 100 of 239 no-caption uploads and 299.8502 audio hours [E1].
+Batch 6 ran at 0.335 minutes per audio hour [E1].
+Batch 6 transcribed 24.9560 audio hours in 8.35 minutes [E1].
+The running total is 120 of 239 no-caption uploads and 324.8062 audio hours [E1].
 
 ## Per-batch timing tables
 
@@ -187,6 +189,31 @@ The running total is 100 of 239 no-caption uploads and 299.8502 audio hours [E1]
 | `ztbhxFU9XDI` | 0:00:30 | 0.421 | 0.840 | 2.780 | 2 | transcribed |
 | `r9MJYsWhjbQ` | 0:43:20 | 18.802 | 0.434 | 14.391 | 225 | transcribed |
 
+### Batch 6
+
+| Id | Audio | Transcribe s | Minutes per audio hour | Download s | Segments | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `w_OH0s_w0ho` | 0:00:25 | 0.220 | 0.522 | 1.558 | 0 | transcribed |
+| `5l8N4U9t83E` | 0:30:26 | 7.494 | 0.246 | 10.486 | 54 | transcribed |
+| `g_yI2ColEJ4` | 0:00:43 | 0.507 | 0.715 | 3.281 | 4 | transcribed |
+| `urlNcFKQdG4` | 0:42:58 | 16.865 | 0.393 | 7.715 | 123 | transcribed |
+| `1F4EGoWn85E` | 0:33:58 | 9.841 | 0.290 | 10.567 | 69 | transcribed |
+| `JIwbvWgIke0` | 0:36:47 | 10.102 | 0.275 | 12.134 | 53 | transcribed |
+| `Li2REf4epB8` | 7:04:28 | 168.050 | 0.396 | 103.338 | 1,295 | transcribed |
+| `rhEf0xhpRnM` | 0:00:15 | 0.344 | 1.409 | 1.596 | 0 | transcribed |
+| `e3HRLt_lYoQ` | 0:00:23 | 0.366 | 0.974 | 1.383 | 1 | transcribed |
+| `uIMTmelQlEo` | 0:00:25 | 0.402 | 0.974 | 1.915 | 2 | transcribed |
+| `orHP_LgIHJo` | 0:57:55 | 15.265 | 0.264 | 9.938 | 74 | transcribed |
+| `_nO5QyZMTQ0` | 8:20:58 | 168.430 | 0.336 | 110.897 | 1,240 | transcribed |
+| `wDWbZKjqoPA` | 0:04:37 | 0.995 | 0.216 | 2.135 | 1 | transcribed |
+| `CxfqAzb4iSQ` | 0:35:40 | 8.168 | 0.229 | 7.890 | 34 | transcribed |
+| `4QvG4ng4lxk` | 0:35:40 | 7.875 | 0.221 | 5.143 | 34 | transcribed |
+| `MwK0xnsfhGU` | 0:56:09 | 18.928 | 0.337 | 9.007 | 163 | transcribed |
+| `S6IwtyV9wTg` | 2:01:34 | 32.091 | 0.264 | 22.328 | 214 | transcribed |
+| `YWzTqpkSRC8` | 0:33:56 | 14.835 | 0.437 | 6.871 | 112 | transcribed |
+| `rDqYWmdyZQw` | 0:43:60 | 12.114 | 0.275 | 8.235 | 97 | transcribed |
+| `5r95K_fROCA` | 0:36:08 | 8.078 | 0.224 | 7.784 | 12 | transcribed |
+
 ## No-caption duration measurement
 
 - No-caption uploads measured: 239 [E7].
@@ -199,23 +226,24 @@ The running total is 100 of 239 no-caption uploads and 299.8502 audio hours [E1]
 - Batch 3 audio hours: 106.1961 [E7].
 - Batch 4 audio hours: 22.3472 [E7].
 - Batch 5 audio hours: 86.2153 [E7].
-- Remaining 139 audio hours: 364.9344 [E7].
-- Measured rate basis: 100 uploads in batches 1 to 5 [E7].
-- Estimated transcription for all 239: 204.76 minutes [E7].
-- Estimated transcription hours for all 239: 3.41 hours [E7].
-- Estimated download for all 239: 210.82 minutes [E7].
-- Estimated total wall for all 239: 415.57 minutes [E7].
-- Estimated total wall hours for all 239: 6.93 hours [E7].
-- Estimated transcription for remaining 139: 112.40 minutes [E7].
-- Estimated total wall for remaining 139: 228.13 minutes [E7].
+- Batch 6 audio hours: 24.9569 [E7].
+- Remaining 119 audio hours: 339.9775 [E7].
+- Measured rate basis: 120 uploads in batches 1 to 6 [E7].
+- Estimated transcription for all 239: 206.12 minutes [E7].
+- Estimated transcription hours for all 239: 3.44 hours [E7].
+- Estimated download for all 239: 206.36 minutes [E7].
+- Estimated total wall for all 239: 412.47 minutes [E7].
+- Estimated total wall hours for all 239: 6.88 hours [E7].
+- Estimated transcription for remaining 119: 105.41 minutes [E7].
+- Estimated total wall for remaining 119: 210.94 minutes [E7].
 
 The 239 no-caption uploads sum to 664.7842 audio hours [E7].
-The 100-upload measured rate is 0.3080 transcription minutes per audio hour [E7].
-The remaining 139 uploads hold 364.9344 audio hours [E7].
+The 120-upload measured rate is 0.3100 transcription minutes per audio hour [E7].
+The remaining 119 uploads hold 339.9775 audio hours [E7].
 
-The remaining 139 uploads need about 112.40 transcription minutes [E7].
-Their sequential wall estimate is 228.13 minutes, or 3.80 hours [E7].
-The all-239 estimate is 204.76 transcription minutes and 415.57 sequential wall minutes [E7].
+The remaining 119 uploads need about 105.41 transcription minutes [E7].
+Their sequential wall estimate is 210.94 minutes, or 3.52 hours [E7].
+The all-239 estimate is 206.12 transcription minutes and 412.47 sequential wall minutes [E7].
 
 ## base.en comparison
 
@@ -242,14 +270,15 @@ Neither file sits in `corpus/youtube-transcripts.json` or any corpus row [E16].
 ## Checked glossary and correction pass
 
 - Glossary schema: `deadlock-coach-name-glossary-1` [E14].
-- Checked hero rows: 25 [E14].
-- Checked weapon rows: 3 [E14].
-- Wrong form rows: 13 [E14].
-- `tiny.en` wrong forms count: 8 [E14].
-- `base.en` wrong forms count: 5 [E14].
-- Corrections applied: 60 across 28 uploads [E15].
+- Checked hero rows: 26 [E14].
+- Checked weapon rows: 4 [E14].
+- Wrong form rows: 20 [E14].
+- `tiny.en` wrong forms count: 14 [E14].
+- `base.en` wrong forms count: 6 [E14].
+- Corrections applied: 112 across 37 uploads [E15].
 - Correction model applied: `tiny.en` [E15].
 - Base comparison transcripts corrected: false [E15].
+- Single mentions kept unchecked: `Billy` and `Victor` [E15].
 
 The correction pass reads only rows in `corpus/deadlock-name-glossary.json` [E14].
 Every correction record names the replaced text and its glossary row [E15].
@@ -257,12 +286,16 @@ No correction guesses a name outside the checked glossary [E14].
 
 | Model | Wrong form | Correct name | Glossary row | Observed count |
 | --- | --- | --- | --- | --- |
-| `tiny.en` | `Hayes` | `Haze` | `hero-haze` | 40 |
+| `tiny.en` | `Hayes` | `Haze` | `hero-haze` | 51 |
 | `base.en` | `Hayes` | `Haze` | `hero-haze` | 9 |
+| `tiny.en` | `Hazel` | `Haze` | `hero-haze` | 12 |
+| `tiny.en` | `Holiday` | `Holliday` | `hero-holliday` | 17 |
+| `base.en` | `holiday` | `Holliday` | `hero-holliday` | 1 |
 | `tiny.en` | `Lady guys` | `Lady Geist` | `hero-lady-geist` | 1 |
 | `base.en` | `Lady guys` | `Lady Geist` | `hero-lady-geist` | 1 |
 | `tiny.en` | `McGinnas` | `McGinnis` | `hero-mcginnis` | 3 |
 | `tiny.en` | `McGinnish` | `McGinnis` | `hero-mcginnis` | 1 |
+| `tiny.en` | `Maurice and Krill` | `Mo and Krill` | `hero-mo-and-krill` | 3 |
 | `tiny.en` | `Racker` | `Wrecker` | `hero-wrecker` | 1 |
 | `base.en` | `record` | `Wrecker` | `hero-wrecker` | 2 |
 | `tiny.en` | `soul rebirth` | `Soul Rebirth` | `weapon-soul-rebirth` | 1 |
@@ -270,6 +303,9 @@ No correction guesses a name outside the checked glossary [E14].
 | `base.en` | `ricochet` | `Ricochet` | `weapon-ricochet` | 2 |
 | `tiny.en` | `frostburn` | `Frostburn` | `weapon-frostburn` | 1 |
 | `base.en` | `frostburn` | `Frostburn` | `weapon-frostburn` | 1 |
+| `tiny.en` | `siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` | 6 |
+| `tiny.en` | `Syphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` | 1 |
+| `tiny.en` | `Siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` | 2 |
 
 | Upload | Model | Segment | Replaced | Replacement | Glossary row |
 | --- | --- | --- | --- | --- | --- |
@@ -281,16 +317,20 @@ No correction guesses a name outside the checked glossary [E14].
 | `AYdnuscRMu8` | `tiny.en` | 85 | `McGinnas` | `McGinnis` | `hero-mcginnis` |
 | `AYdnuscRMu8` | `tiny.en` | 112 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `AYdnuscRMu8` | `tiny.en` | 170 | `Lady guys` | `Lady Geist` | `hero-lady-geist` |
+| `AYdnuscRMu8` | `tiny.en` | 422 | `Hazel` | `Haze` | `hero-haze` |
 | `AYdnuscRMu8` | `tiny.en` | 686 | `frostburn` | `Frostburn` | `weapon-frostburn` |
 | `YJZPzvx6a14` | `tiny.en` | 1349 | `Hayes` | `Haze` | `hero-haze` |
+| `YJZPzvx6a14` | `tiny.en` | 1574 | `Maurice and Krill` | `Mo and Krill` | `hero-mo-and-krill` |
 | `0nZ0Ja7hAZ0` | `tiny.en` | 896 | `Hayes` | `Haze` | `hero-haze` |
 | `cb8M_3vuxbs` | `tiny.en` | 15 | `Hayes` | `Haze` | `hero-haze` |
+| `vC5J1-ZUP3c` | `tiny.en` | 151 | `Maurice and Krill` | `Mo and Krill` | `hero-mo-and-krill` |
 | `mXut65FT-OY` | `tiny.en` | 149 | `Hayes` | `Haze` | `hero-haze` |
 | `tDWQQGj8PmA` | `tiny.en` | 268 | `Hayes` | `Haze` | `hero-haze` |
 | `LsZC-QKKHk0` | `tiny.en` | 0 | `Hayes` | `Haze` | `hero-haze` |
 | `LsZC-QKKHk0` | `tiny.en` | 1 | `Hayes` | `Haze` | `hero-haze` |
 | `LsZC-QKKHk0` | `tiny.en` | 342 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `2VwnokuNfHo` | `tiny.en` | 1 | `Hayes` | `Haze` | `hero-haze` |
+| `x3C83El8lb0` | `tiny.en` | 601 | `Hazel` | `Haze` | `hero-haze` |
 | `Pzq2vd5PyJ4` | `tiny.en` | 386 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `Pzq2vd5PyJ4` | `tiny.en` | 393 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `_Dqx4Ufx930` | `tiny.en` | 896 | `Hayes` | `Haze` | `hero-haze` |
@@ -304,19 +344,27 @@ No correction guesses a name outside the checked glossary [E14].
 | `muC7Z1WCj9w` | `tiny.en` | 284 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `muC7Z1WCj9w` | `tiny.en` | 355 | `Hayes` | `Haze` | `hero-haze` |
 | `_P4ptvHcw1E` | `tiny.en` | 29 | `McGinnish` | `McGinnis` | `hero-mcginnis` |
+| `_P4ptvHcw1E` | `tiny.en` | 78 | `Holiday` | `Holliday` | `hero-holliday` |
 | `7ryHFUFd0Io` | `tiny.en` | 839 | `Hayes` | `Haze` | `hero-haze` |
 | `sVAt0oRvM_8` | `tiny.en` | 149 | `Hayes` | `Haze` | `hero-haze` |
 | `BdVRMLGFoYo` | `tiny.en` | 1471 | `Hayes` | `Haze` | `hero-haze` |
 | `BdVRMLGFoYo` | `tiny.en` | 1577 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `-9RRBd2T5p4` | `tiny.en` | 140 | `Hayes` | `Haze` | `hero-haze` |
 | `-9RRBd2T5p4` | `tiny.en` | 895 | `Hayes` | `Haze` | `hero-haze` |
+| `T57UUh-Omjc` | `tiny.en` | 75 | `Holiday` | `Holliday` | `hero-holliday` |
+| `T57UUh-Omjc` | `tiny.en` | 76 | `Holiday` | `Holliday` | `hero-holliday` |
+| `T57UUh-Omjc` | `tiny.en` | 93 | `Holiday` | `Holliday` | `hero-holliday` |
 | `T57UUh-Omjc` | `tiny.en` | 347 | `McGinnas` | `McGinnis` | `hero-mcginnis` |
 | `T57UUh-Omjc` | `tiny.en` | 353 | `McGinnas` | `McGinnis` | `hero-mcginnis` |
 | `T57UUh-Omjc` | `tiny.en` | 647 | `Hayes` | `Haze` | `hero-haze` |
+| `T57UUh-Omjc` | `tiny.en` | 655 | `Hazel` | `Haze` | `hero-haze` |
 | `KcllZHy8_Lk` | `tiny.en` | 1154 | `Hayes` | `Haze` | `hero-haze` |
 | `KcllZHy8_Lk` | `tiny.en` | 1157 | `Hayes` | `Haze` | `hero-haze` |
 | `KcllZHy8_Lk` | `tiny.en` | 1159 | `Hayes` | `Haze` | `hero-haze` |
 | `KcllZHy8_Lk` | `tiny.en` | 1212 | `Hayes` | `Haze` | `hero-haze` |
+| `KcllZHy8_Lk` | `tiny.en` | 1440 | `Holiday` | `Holliday` | `hero-holliday` |
+| `KcllZHy8_Lk` | `tiny.en` | 2421 | `Holiday` | `Holliday` | `hero-holliday` |
+| `KcllZHy8_Lk` | `tiny.en` | 2423 | `Holiday` | `Holliday` | `hero-holliday` |
 | `YuRpVyC1kdo` | `tiny.en` | 122 | `Hayes` | `Haze` | `hero-haze` |
 | `YuRpVyC1kdo` | `tiny.en` | 131 | `Hayes` | `Haze` | `hero-haze` |
 | `YuRpVyC1kdo` | `tiny.en` | 241 | `Hayes` | `Haze` | `hero-haze` |
@@ -324,15 +372,55 @@ No correction guesses a name outside the checked glossary [E14].
 | `YuRpVyC1kdo` | `tiny.en` | 247 | `Hayes` | `Haze` | `hero-haze` |
 | `YuRpVyC1kdo` | `tiny.en` | 451 | `Hayes` | `Haze` | `hero-haze` |
 | `YuRpVyC1kdo` | `tiny.en` | 517 | `Hayes` | `Haze` | `hero-haze` |
+| `YuRpVyC1kdo` | `tiny.en` | 893 | `Holiday` | `Holliday` | `hero-holliday` |
 | `jW2m21Nppw0` | `tiny.en` | 712 | `Hayes` | `Haze` | `hero-haze` |
 | `SxxdVPxUsZ4` | `tiny.en` | 10 | `Hayes` | `Haze` | `hero-haze` |
 | `SxxdVPxUsZ4` | `tiny.en` | 11 | `Hayes` | `Haze` | `hero-haze` |
+| `SxxdVPxUsZ4` | `tiny.en` | 255 | `Holiday` | `Holliday` | `hero-holliday` |
 | `PPaENVIzvr0` | `tiny.en` | 76 | `Hayes` | `Haze` | `hero-haze` |
 | `PPaENVIzvr0` | `tiny.en` | 220 | `ricochet` | `Ricochet` | `weapon-ricochet` |
+| `PPaENVIzvr0` | `tiny.en` | 235 | `Hazel` | `Haze` | `hero-haze` |
 | `PPaENVIzvr0` | `tiny.en` | 557 | `Hayes` | `Haze` | `hero-haze` |
+| `tnSq6ozHDcA` | `tiny.en` | 253 | `Holiday` | `Holliday` | `hero-holliday` |
+| `tnSq6ozHDcA` | `tiny.en` | 266 | `Holiday` | `Holliday` | `hero-holliday` |
+| `tnSq6ozHDcA` | `tiny.en` | 343 | `Holiday` | `Holliday` | `hero-holliday` |
 | `7tX1nUsENHc` | `tiny.en` | 351 | `Hayes` | `Haze` | `hero-haze` |
 | `7tX1nUsENHc` | `tiny.en` | 647 | `Hayes` | `Haze` | `hero-haze` |
 | `r9MJYsWhjbQ` | `tiny.en` | 27 | `Hayes` | `Haze` | `hero-haze` |
+| `urlNcFKQdG4` | `tiny.en` | 100 | `Hazel` | `Haze` | `hero-haze` |
+| `urlNcFKQdG4` | `tiny.en` | 103 | `Hazel` | `Haze` | `hero-haze` |
+| `1F4EGoWn85E` | `tiny.en` | 15 | `Holiday` | `Holliday` | `hero-holliday` |
+| `1F4EGoWn85E` | `tiny.en` | 62 | `Syphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `1F4EGoWn85E` | `tiny.en` | 62 | `Hayes` | `Haze` | `hero-haze` |
+| `Li2REf4epB8` | `tiny.en` | 361 | `Hazel` | `Haze` | `hero-haze` |
+| `Li2REf4epB8` | `tiny.en` | 362 | `Hazel` | `Haze` | `hero-haze` |
+| `Li2REf4epB8` | `tiny.en` | 627 | `Hayes` | `Haze` | `hero-haze` |
+| `Li2REf4epB8` | `tiny.en` | 944 | `Holiday` | `Holliday` | `hero-holliday` |
+| `Li2REf4epB8` | `tiny.en` | 1101 | `Hayes` | `Haze` | `hero-haze` |
+| `Li2REf4epB8` | `tiny.en` | 1104 | `Hayes` | `Haze` | `hero-haze` |
+| `Li2REf4epB8` | `tiny.en` | 1124 | `Holiday` | `Holliday` | `hero-holliday` |
+| `Li2REf4epB8` | `tiny.en` | 1176 | `siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `Li2REf4epB8` | `tiny.en` | 1176 | `Siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `Li2REf4epB8` | `tiny.en` | 1178 | `siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `Li2REf4epB8` | `tiny.en` | 1179 | `siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `Li2REf4epB8` | `tiny.en` | 1180 | `siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `Li2REf4epB8` | `tiny.en` | 1198 | `Hayes` | `Haze` | `hero-haze` |
+| `Li2REf4epB8` | `tiny.en` | 1232 | `Holiday` | `Holliday` | `hero-holliday` |
+| `Li2REf4epB8` | `tiny.en` | 1248 | `Holiday` | `Holliday` | `hero-holliday` |
+| `Li2REf4epB8` | `tiny.en` | 1280 | `siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `orHP_LgIHJo` | `tiny.en` | 22 | `Maurice and Krill` | `Mo and Krill` | `hero-mo-and-krill` |
+| `orHP_LgIHJo` | `tiny.en` | 36 | `Hazel` | `Haze` | `hero-haze` |
+| `orHP_LgIHJo` | `tiny.en` | 37 | `Hazel` | `Haze` | `hero-haze` |
+| `_nO5QyZMTQ0` | `tiny.en` | 49 | `Siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `_nO5QyZMTQ0` | `tiny.en` | 51 | `siphon bullets` | `Siphon Bullets` | `weapon-siphon-bullets` |
+| `_nO5QyZMTQ0` | `tiny.en` | 217 | `Hayes` | `Haze` | `hero-haze` |
+| `_nO5QyZMTQ0` | `tiny.en` | 249 | `Hazel` | `Haze` | `hero-haze` |
+| `_nO5QyZMTQ0` | `tiny.en` | 316 | `Hayes` | `Haze` | `hero-haze` |
+| `_nO5QyZMTQ0` | `tiny.en` | 386 | `Hazel` | `Haze` | `hero-haze` |
+| `_nO5QyZMTQ0` | `tiny.en` | 387 | `Hayes` | `Haze` | `hero-haze` |
+| `YWzTqpkSRC8` | `tiny.en` | 27 | `Hayes` | `Haze` | `hero-haze` |
+| `YWzTqpkSRC8` | `tiny.en` | 33 | `Hayes` | `Haze` | `hero-haze` |
+| `YWzTqpkSRC8` | `tiny.en` | 34 | `Hayes` | `Haze` | `hero-haze` |
 
 ## Skip rule
 
@@ -340,14 +428,14 @@ I check caption tracks before download and after download for each upload [E4].
 
 I skip an upload if a manual or automatic language track appears [E4].
 I record status `skipped` for that upload [E4].
-Skipped count for batches 1 to 5: 0 [E1].
+Skipped count for batches 1 to 6: 0 [E1].
 
-No upload triggered the skip rule in batches 1 to 5 [E1].
+No upload triggered the skip rule in batches 1 to 6 [E1].
 
 ## Method
 
-I selected the 100 earliest Deadlock uploads with `caption_status` `no-captions` from `corpus/youtube-captions.json` [E2].
-I split them into five sequential batches of 20 [E1].
+I selected the 120 earliest Deadlock uploads with `caption_status` `no-captions` from `corpus/youtube-captions.json` [E2].
+I split them into six sequential batches of 20 [E1].
 I downloaded audio one video at a time with yt-dlp 2026.12.12 and a visitor token [E4].
 
 I decoded audio with ffmpeg 8.1.1 to 16 kHz mono PCM in 900-second chunks [E4].
@@ -364,9 +452,9 @@ I deleted each audio file after transcription and stored time-segment transcript
 
 ## Limits
 
-The 100 transcriptions cover 299.8502 of 664.7842 no-caption audio hours [E7].
-The remaining 139 no-caption uploads stay unrun until Buffy confirms the next slice [E7].
-The estimate uses the measured 100-upload rate and carries download variance [E7].
+The 120 transcriptions cover 324.8062 of 664.7842 no-caption audio hours [E7].
+The remaining 119 no-caption uploads stay unrun until Buffy confirms the next slice [E7].
+The estimate uses the measured 120-upload rate and carries download variance [E7].
 
 The 2-upload `base.en` test is a small check, not a survey [E9].
 `base.en` remains wrong on some hero names in this sample [E9].

@@ -23,7 +23,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 86,
+          "observed_count": 90,
           "evidence_uploads": [
             "5gvx3CDutJY",
             "KJM1DpsDJXw",
@@ -56,7 +56,10 @@
             "SxxdVPxUsZ4",
             "PPaENVIzvr0",
             "7tX1nUsENHc",
-            "dRS2XSUIkAw"
+            "dRS2XSUIkAw",
+            "JIwbvWgIke0",
+            "Li2REf4epB8",
+            "YWzTqpkSRC8"
           ]
         },
         "base.en": {
@@ -72,7 +75,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 15,
+          "observed_count": 16,
           "evidence_uploads": [
             "1lVgueus0I8",
             "YJZPzvx6a14",
@@ -83,7 +86,8 @@
             "7ryHFUFd0Io",
             "-9RRBd2T5p4",
             "T57UUh-Omjc",
-            "PPaENVIzvr0"
+            "PPaENVIzvr0",
+            "Li2REf4epB8"
           ]
         },
         "base.en": {
@@ -99,7 +103,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 44,
+          "observed_count": 49,
           "evidence_uploads": [
             "_fkLoUApQD8",
             "muC7Z1WCj9w",
@@ -111,7 +115,10 @@
             "YuRpVyC1kdo",
             "jW2m21Nppw0",
             "PPaENVIzvr0",
-            "7tX1nUsENHc"
+            "7tX1nUsENHc",
+            "Li2REf4epB8",
+            "_nO5QyZMTQ0",
+            "MwK0xnsfhGU"
           ]
         },
         "base.en": {
@@ -129,7 +136,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 16,
+          "observed_count": 18,
           "evidence_uploads": [
             "YJZPzvx6a14",
             "hfdikObY_EA",
@@ -139,7 +146,9 @@
             "T57UUh-Omjc",
             "KcllZHy8_Lk",
             "YuRpVyC1kdo",
-            "PPaENVIzvr0"
+            "PPaENVIzvr0",
+            "_nO5QyZMTQ0",
+            "MwK0xnsfhGU"
           ]
         },
         "base.en": {
@@ -176,7 +185,7 @@
         {
           "model": "tiny.en",
           "form": "Hayes",
-          "observed_count": 40,
+          "observed_count": 51,
           "evidence_uploads": [
             "AYdnuscRMu8",
             "YJZPzvx6a14",
@@ -201,7 +210,11 @@
             "SxxdVPxUsZ4",
             "PPaENVIzvr0",
             "7tX1nUsENHc",
-            "r9MJYsWhjbQ"
+            "r9MJYsWhjbQ",
+            "1F4EGoWn85E",
+            "Li2REf4epB8",
+            "_nO5QyZMTQ0",
+            "YWzTqpkSRC8"
           ]
         },
         {
@@ -211,11 +224,26 @@
           "evidence_uploads": [
             "AYdnuscRMu8"
           ]
+        },
+        {
+          "model": "tiny.en",
+          "form": "Hazel",
+          "observed_count": 12,
+          "evidence_uploads": [
+            "AYdnuscRMu8",
+            "x3C83El8lb0",
+            "T57UUh-Omjc",
+            "PPaENVIzvr0",
+            "urlNcFKQdG4",
+            "Li2REf4epB8",
+            "orHP_LgIHJo",
+            "_nO5QyZMTQ0"
+          ]
         }
       ],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 32,
+          "observed_count": 42,
           "evidence_uploads": [
             "AYdnuscRMu8",
             "YJZPzvx6a14",
@@ -238,7 +266,11 @@
             "KcllZHy8_Lk",
             "YuRpVyC1kdo",
             "PPaENVIzvr0",
-            "dRS2XSUIkAw"
+            "dRS2XSUIkAw",
+            "urlNcFKQdG4",
+            "Li2REf4epB8",
+            "orHP_LgIHJo",
+            "_nO5QyZMTQ0"
           ]
         },
         "base.en": {
@@ -248,7 +280,48 @@
           ]
         }
       },
-      "note": "Hayes is the observed wrong form for Haze in the checked uploads."
+      "note": "Hayes is the observed wrong form for Haze in checked uploads. Batch 6 adds tiny.en Hazel."
+    },
+    {
+      "id": "hero-holliday",
+      "kind": "hero",
+      "canonical": "Holliday",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "Holiday",
+          "observed_count": 17,
+          "evidence_uploads": [
+            "_P4ptvHcw1E",
+            "T57UUh-Omjc",
+            "KcllZHy8_Lk",
+            "YuRpVyC1kdo",
+            "SxxdVPxUsZ4",
+            "tnSq6ozHDcA",
+            "1F4EGoWn85E",
+            "Li2REf4epB8"
+          ]
+        },
+        {
+          "model": "base.en",
+          "form": "holiday",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      },
+      "note": "Batch 6 adds tiny.en Holiday and base.en holiday. Titles in the corpus use Holliday."
     },
     {
       "id": "hero-infernus",
@@ -257,7 +330,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 18,
+          "observed_count": 22,
           "evidence_uploads": [
             "KJM1DpsDJXw",
             "1lVgueus0I8",
@@ -270,7 +343,11 @@
             "T57UUh-Omjc",
             "PPaENVIzvr0",
             "7tX1nUsENHc",
-            "dRS2XSUIkAw"
+            "dRS2XSUIkAw",
+            "1F4EGoWn85E",
+            "Li2REf4epB8",
+            "S6IwtyV9wTg",
+            "YWzTqpkSRC8"
           ]
         },
         "base.en": {
@@ -286,7 +363,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 55,
+          "observed_count": 58,
           "evidence_uploads": [
             "TpAEQXPmDRw",
             "1lVgueus0I8",
@@ -307,7 +384,8 @@
             "G5SDCrhTE8M",
             "YuRpVyC1kdo",
             "jW2m21Nppw0",
-            "PPaENVIzvr0"
+            "PPaENVIzvr0",
+            "Li2REf4epB8"
           ]
         },
         "base.en": {
@@ -325,7 +403,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 24,
+          "observed_count": 27,
           "evidence_uploads": [
             "YJZPzvx6a14",
             "mXut65FT-OY",
@@ -338,7 +416,8 @@
             "KcllZHy8_Lk",
             "G5SDCrhTE8M",
             "jW2m21Nppw0",
-            "PPaENVIzvr0"
+            "PPaENVIzvr0",
+            "Li2REf4epB8"
           ]
         },
         "base.en": {
@@ -391,7 +470,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 70,
+          "observed_count": 73,
           "evidence_uploads": [
             "1lVgueus0I8",
             "YJZPzvx6a14",
@@ -421,7 +500,9 @@
             "SxxdVPxUsZ4",
             "PPaENVIzvr0",
             "tnSq6ozHDcA",
-            "r9MJYsWhjbQ"
+            "r9MJYsWhjbQ",
+            "1F4EGoWn85E",
+            "Li2REf4epB8"
           ]
         },
         "base.en": {
@@ -488,7 +569,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 34,
+          "observed_count": 36,
           "evidence_uploads": [
             "1Oz0s4v8sK4",
             "0nZ0Ja7hAZ0",
@@ -505,7 +586,9 @@
             "T57UUh-Omjc",
             "KcllZHy8_Lk",
             "YuRpVyC1kdo",
-            "SxxdVPxUsZ4"
+            "SxxdVPxUsZ4",
+            "Li2REf4epB8",
+            "_nO5QyZMTQ0"
           ]
         },
         "base.en": {
@@ -518,7 +601,18 @@
       "id": "hero-mo-and-krill",
       "kind": "hero",
       "canonical": "Mo and Krill",
-      "wrong_forms": [],
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "Maurice and Krill",
+          "observed_count": 3,
+          "evidence_uploads": [
+            "YJZPzvx6a14",
+            "vC5J1-ZUP3c",
+            "orHP_LgIHJo"
+          ]
+        }
+      ],
       "observed_canonical": {
         "tiny.en": {
           "observed_count": 2,
@@ -532,7 +626,7 @@
           "evidence_uploads": []
         }
       },
-      "note": "Observed spoken form in batch 5. The batch 4 title writes Mo' & Krill."
+      "note": "Observed spoken form in batch 5. The batch 4 title writes Mo' & Krill. Batch 6 adds tiny.en Maurice and Krill."
     },
     {
       "id": "hero-paradox",
@@ -589,7 +683,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 29,
+          "observed_count": 30,
           "evidence_uploads": [
             "5gvx3CDutJY",
             "YJZPzvx6a14",
@@ -608,7 +702,8 @@
             "-9RRBd2T5p4",
             "KcllZHy8_Lk",
             "YuRpVyC1kdo",
-            "jW2m21Nppw0"
+            "jW2m21Nppw0",
+            "_nO5QyZMTQ0"
           ]
         },
         "base.en": {
@@ -661,12 +756,13 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 8,
+          "observed_count": 10,
           "evidence_uploads": [
             "-9RRBd2T5p4",
             "T57UUh-Omjc",
             "KcllZHy8_Lk",
-            "YuRpVyC1kdo"
+            "YuRpVyC1kdo",
+            "Li2REf4epB8"
           ]
         },
         "base.en": {
@@ -724,7 +820,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 25,
+          "observed_count": 26,
           "evidence_uploads": [
             "5gvx3CDutJY",
             "YJZPzvx6a14",
@@ -736,7 +832,8 @@
             "T57UUh-Omjc",
             "KcllZHy8_Lk",
             "YuRpVyC1kdo",
-            "jW2m21Nppw0"
+            "jW2m21Nppw0",
+            "_nO5QyZMTQ0"
           ]
         },
         "base.en": {
@@ -826,7 +923,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 18,
+          "observed_count": 22,
           "evidence_uploads": [
             "KJM1DpsDJXw",
             "YJZPzvx6a14",
@@ -837,7 +934,9 @@
             "3Dc6Oxowf1Q",
             "BdVRMLGFoYo",
             "KcllZHy8_Lk",
-            "PPaENVIzvr0"
+            "PPaENVIzvr0",
+            "Li2REf4epB8",
+            "S6IwtyV9wTg"
           ]
         },
         "base.en": {
@@ -946,9 +1045,10 @@
       ],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 3,
+          "observed_count": 4,
           "evidence_uploads": [
-            "SxxdVPxUsZ4"
+            "SxxdVPxUsZ4",
+            "_nO5QyZMTQ0"
           ]
         },
         "base.en": {
@@ -957,6 +1057,50 @@
         }
       },
       "note": "Lowercase form is the only observed wrong form."
+    },
+    {
+      "id": "weapon-siphon-bullets",
+      "kind": "weapon",
+      "canonical": "Siphon Bullets",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "siphon bullets",
+          "observed_count": 6,
+          "evidence_uploads": [
+            "Li2REf4epB8",
+            "_nO5QyZMTQ0"
+          ]
+        },
+        {
+          "model": "tiny.en",
+          "form": "Syphon bullets",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "1F4EGoWn85E"
+          ]
+        },
+        {
+          "model": "tiny.en",
+          "form": "Siphon bullets",
+          "observed_count": 2,
+          "evidence_uploads": [
+            "Li2REf4epB8",
+            "_nO5QyZMTQ0"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      },
+      "note": "Batch 6 adds casing and spelling wrong forms."
     }
   ]
 }

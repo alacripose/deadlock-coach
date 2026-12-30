@@ -4,7 +4,7 @@ This is the family project for Ala. It analyzes Ala streams and Deadlock match p
 
 ## State
 
-Lane 0 and lane 1 are complete. Lane 6 captions are measured. Lane 7 local transcription has 100 of 239 no-caption uploads transcribed. The owner ticket is T-THALIA-0001. The GitHub issue is alacripose/deadlock-coach#1. The branch is thalia/deadlock-coach.
+Lane 0 and lane 1 are complete. Lane 6 captions are measured. Lane 7 local transcription has 120 of 239 no-caption uploads transcribed. The owner ticket is T-THALIA-0001. The GitHub issue is alacripose/deadlock-coach#1. The branch is thalia/deadlock-coach.
 
 ## Caption coverage
 
