@@ -9,7 +9,7 @@
     "not_visible_rows": 2,
     "rows_total": 526
   },
-  "method": "Public channel tabs Videos, Shorts and Live read in the preview browser. Per-row upload date, duration and description read from the YouTube player metadata endpoint. Signed-out session. Thumbnails read for numeric-titled rows and Rock and stone. Two declared uploads are not visible; they have explicit not_visible rows.",
+  "method": "Public channel tabs Videos, Shorts and Live read in the preview browser as a signed-out session. Owner browser read supplied yt-all-ids.txt with 524 ids: 413 videos, 60 shorts, 51 live. The two id sets match one for one. Per-row upload date, duration and description read from the YouTube player metadata endpoint. Thumbnails read for numeric-titled rows and Rock and stone. Two declared uploads are not visible in both reads; they have explicit not_visible_owner_read rows.",
   "classification_rule": "Deadlock means Deadlock match, highlight or stream gameplay. Deadlock rows whose title or description names a mod or skin are marked modded=true and stay in the corpus. Other means other game, mod showcase, outro or non-game short. Unclear means title, description and thumbnail did not settle the game; unclear rows stay out of the corpus. Video rows before 2024-08-23 are other. Mod words, skin, showcase, mod download and similar in title or description mark other unless the row is Deadlock gameplay. Empulse, d.va and other game names mark other. 2026 numeric-titled VODs are kind stream. Shorts count in the 526.",
   "summary": {
     "rows_total": 526,
@@ -20,7 +20,25 @@
     "deadlock_count": 354,
     "other_count": 169,
     "unclear_count": 1,
-    "modded_deadlock_count": 3,
+    "modded_deadlock_count": 5,
+    "owner_crosscheck": {
+      "owner_list_file": "yt-all-ids.txt",
+      "owner_unique_ids": 524,
+      "observed_unique_ids": 524,
+      "match_one_for_one": true,
+      "missing_in_observed": [],
+      "extra_in_observed": [],
+      "owner_tabs": {
+        "videos": 413,
+        "shorts": 60,
+        "live": 51
+      },
+      "reads": {
+        "signed_out": "public channel read 2026-12-30",
+        "owner": "owner browser read 2026-12-30"
+      },
+      "not_visible_in_both_reads": 2
+    },
     "by_kind": {
       "video": {
         "total": 408,
@@ -8945,11 +8963,11 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=-JWBcXT8VPE",
       "class": "deadlock",
-      "modded": false,
-      "reason": "deadlock_match_or_highlight",
+      "modded": true,
+      "reason": "deadlock_modded_gameplay",
       "thumbnail_evidence": "",
       "source": "public channel read 2026-12-30; YouTube player metadata",
-      "digest": "blake3:b75741a481603d9e3a5b430df53da9e4d9b350c1c7bb14c266eb333b07ac50c4",
+      "digest": "blake3:94e2ed1f920e7cd5bf7c7032eda3ea47d152a4e06323885454ee69431f7afe47",
       "section": "video"
     },
     {
@@ -8962,16 +8980,16 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=RRqENjQGeBs",
       "class": "deadlock",
-      "modded": false,
-      "reason": "deadlock_match_or_highlight",
+      "modded": true,
+      "reason": "deadlock_modded_gameplay",
       "thumbnail_evidence": "",
       "source": "public channel read 2026-12-30; YouTube player metadata",
-      "digest": "blake3:835e5de11f6dbd75c1a3669f0bcb38afd09f62146b8d7b15de5901d9298751a4",
+      "digest": "blake3:858d9f4c76a5374d5bda61e08e46497d4558f91c1f997b04c899a1469849cba8",
       "section": "video"
     },
     {
       "id": "not-visible-001",
-      "title": "not visible in signed-out read",
+      "title": "not visible in signed-out and owner reads",
       "date": "",
       "published_at": "",
       "duration": "",
@@ -8980,15 +8998,20 @@
       "url": "https://www.youtube.com/@alacripose",
       "class": "not_visible",
       "modded": null,
-      "reason": "not_visible_signed_out",
+      "reason": "not_visible_owner_read",
       "thumbnail_evidence": "",
-      "source": "signed-out public channel read 2026-12-30",
-      "digest": "blake3:545f87325a7573e9755910494309ed1f7f5cb3024aa4659ba08bd3bacde745cc",
-      "placeholder": true
+      "source": "signed-out public read 2026-12-30; owner browser read 2026-12-30",
+      "digest": "blake3:68a3d9a90e21481e053f9852ab10a1eab34b22448bfab2fa781f6ba6288295d5",
+      "placeholder": true,
+      "owner_read": "not_visible_owner_read",
+      "reads": [
+        "signed-out public read 2026-12-30",
+        "owner browser read 2026-12-30"
+      ]
     },
     {
       "id": "not-visible-002",
-      "title": "not visible in signed-out read",
+      "title": "not visible in signed-out and owner reads",
       "date": "",
       "published_at": "",
       "duration": "",
@@ -8997,11 +9020,16 @@
       "url": "https://www.youtube.com/@alacripose",
       "class": "not_visible",
       "modded": null,
-      "reason": "not_visible_signed_out",
+      "reason": "not_visible_owner_read",
       "thumbnail_evidence": "",
-      "source": "signed-out public channel read 2026-12-30",
-      "digest": "blake3:e349e407c67d1d0260265bf047464843f5ac9e6c3151d7324298d4b593a3636b",
-      "placeholder": true
+      "source": "signed-out public read 2026-12-30; owner browser read 2026-12-30",
+      "digest": "blake3:ff9d407fdf1b4dab46e174d85c4b3770ea60ab2422e17d0cf1d5b0ae3222393b",
+      "placeholder": true,
+      "owner_read": "not_visible_owner_read",
+      "reads": [
+        "signed-out public read 2026-12-30",
+        "owner browser read 2026-12-30"
+      ]
     }
   ]
 }
