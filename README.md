@@ -4,7 +4,11 @@ This is the family project for Ala. It analyzes Ala streams and Deadlock match p
 
 ## State
 
-Lane 0 and lane 1 are in progress. The owner ticket is T-THALIA-0001. The GitHub issue is alacripose/deadlock-coach#1. The branch is thalia/deadlock-coach.
+Lane 0 and lane 1 are complete. Lane 6 captions are measured. Lane 7 local transcription is in progress. The owner ticket is T-THALIA-0001. The GitHub issue is alacripose/deadlock-coach#1. The branch is thalia/deadlock-coach.
+
+## Caption coverage
+
+Measured on 2026-12-30 across 354 Deadlock uploads. 115 uploads have usable English auto captions and 239 have no captions (228 `no-track`, 11 `live-chat-only`). By kind: 92 of 282 videos, 18 of 53 shorts, 5 of 19 streams. By modded state: 3 of 5 modded uploads, 112 of 349 unmodded uploads. Caption text is split into 120,038 time segments. Only English auto track text is stored.
 
 ## Layout
 

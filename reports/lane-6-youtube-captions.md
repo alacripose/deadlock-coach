@@ -8,12 +8,15 @@
 | E2 | observed evidence | `corpus/youtube-captions.json` earliest rows |
 | E3 | observed evidence | `probes/T-THALIA-0001/captions-scan.jsonl` |
 | E4 | observed evidence | `probes/T-THALIA-0001/prose-gate-lane6-report.json` |
-| E5 | observed evidence | `probes/T-THALIA-0001/caption-scan.py` |
-| E6 | observed evidence | `probes/T-THALIA-0001/caption-retry.py` |
-| E7 | open question | local transcription start |
+| E5 | observed evidence | `probes/T-THALIA-0001/caption-segments.py` |
+| E6 | observed evidence | `probes/T-THALIA-0001/caption-scan.py` |
+| E7 | observed evidence | `probes/T-THALIA-0001/build-captions-segments.js` |
+| E8 | observed evidence | `probes/T-THALIA-0001/captions-segments.jsonl` |
+| E9 | observed evidence | `probes/T-THALIA-0001/transcribe-lane7.py` |
 
 ## Result
 
+- Measurement date: 2026-12-30 [E1].
 - Deadlock uploads measured: 354 [E1].
 - Deadlock uploads with usable captions: 115 [E1].
 - Deadlock uploads with no captions: 239 [E1].
@@ -24,30 +27,63 @@
 - Caption characters total: 3,001,331 [E1].
 - No-track rows: 228 [E1].
 - Live-chat-only rows: 11 [E1].
-- Video rows with captions: 92 of 282 [E1].
-- Short rows with captions: 18 of 53 [E1].
-- Stream rows with captions: 5 of 19 [E1].
+- Caption rows with time segments: 115 [E1].
+- Caption segments total: 120,038 [E1].
 - Earliest Deadlock upload: `5gvx3CDutJY`, date 2024-08-23, status `no-captions`, reason `live-chat-only` [E2].
-- Earliest Deadlock upload with usable captions: `_wDXSn1EBA8`, date 2024-08-31, title `a dubious little creachure`, auto track, 116 characters [E2].
+- Earliest Deadlock upload with usable captions: `_wDXSn1EBA8`, date 2024-08-31, title `a dubious little creachure`, auto track, 116 characters, 4 segments [E2].
+
+## Coverage score by kind and modded
+
+| Kind | Uploads | With captions | No captions | Coverage |
+| --- | --- | --- | --- | --- |
+| video | 282 | 92 | 190 | 32.6% |
+| short | 53 | 18 | 35 | 34.0% |
+| stream | 19 | 5 | 14 | 26.3% |
+
+| Modded state | Uploads | With captions | No captions | Coverage |
+| --- | --- | --- | --- | --- |
+| unmodded | 349 | 112 | 237 | 32.1% |
+| modded | 5 | 3 | 2 | 60.0% |
+
+Video rows provide the largest captioned set with 92 uploads [E1].
+Short rows provide the highest kind coverage with 34.0 percent [E1].
+
+Modded rows provide 3 captioned uploads from 5 measured rows [E1].
+The small modded sample limits its coaching weight [E1].
+
+No scoring uses upload date range [E1].
+
+## Time segments
+
+Every usable caption row holds a `caption_segments` array with `start_ms`, `end_ms`, `start` and `text` [E1].
+The segments come from json3 caption events in published order [E5].
+
+A coaching line can point at a minute instead of a whole video [E1].
+The earliest captioned upload has 4 segments [E2].
+
+## Other languages
+
+All 115 captioned rows list more than one auto caption language option [E1].
+No row has a non-English manual subtitle track [E1].
+
+The corpus stores English auto track text only [E1].
+The corpus stores no other-language caption text [E1].
 
 ## Method
 
 I measured every Deadlock upload from `corpus/youtube-captions.json` [E1].
-I read caption track lists from YouTube player metadata with yt-dlp 2026.12.12 [E5].
-I downloaded the English original track and stored text from json3 events [E5].
+I read caption track lists from YouTube player metadata with yt-dlp 2026.12.12 [E6].
 
-I marked rows with no caption track or only live chat as `no-captions` [E3].
-I retried rate-limited rows with a visitor token and checked live-chat rows [E6].
-No local transcription ran [E5].
+I downloaded the English auto track and split json3 events by time [E5].
+I retried rate-limited rows with a visitor token [E6].
 
-Usable captions mean a non-empty English caption track [E1].
-Live chat is not a caption track [E3].
-All usable rows use an auto-generated English track [E1].
+I refetched every usable row and checked segment counts [E8].
+I rebuilt the summary with coverage scores by kind and modded state [E7].
+No local transcription ran in lane 6 [E5].
 
-## Open
-
-The next step waits for owner word on local transcription [E7].
-The corpus holds the caption text for transcript records [E1].
+Live-chat-only rows stay `no-captions` with reason `live-chat-only` [E3].
+No-track rows stay `no-captions` with reason `no-track` [E3].
+Lane 7 local transcription runs separately with a small CPU model [E9].
 
 ## Prose gate
 
