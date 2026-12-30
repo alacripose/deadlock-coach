@@ -1,0 +1,609 @@
+{
+  "schema": "deadlock-coach-name-glossary-1",
+  "produced": "2026-12-30",
+  "checked": true,
+  "checked_on": "2026-12-30",
+  "scope": "Checked names observed in lane 7 transcript corpus and the base.en comparison files; corrections use only these rows.",
+  "source_paths": [
+    "corpus/youtube-transcripts.json",
+    "corpus/youtube-transcript-comparison.json",
+    "probes/T-THALIA-0001/youtube-transcripts.json",
+    "probes/T-THALIA-0001/youtube-transcript-comparison.json"
+  ],
+  "models": [
+    "tiny.en",
+    "base.en"
+  ],
+  "correction_rule": "A correction replaces only a listed wrong_form for the row model. Each correction record names the replaced text and its glossary row.",
+  "rows": [
+    {
+      "id": "hero-abrams",
+      "kind": "hero",
+      "canonical": "Abrams",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 47,
+          "evidence_uploads": [
+            "5gvx3CDutJY",
+            "KJM1DpsDJXw",
+            "1lVgueus0I8",
+            "YJZPzvx6a14",
+            "0nZ0Ja7hAZ0",
+            "8SNcIRlAMqU",
+            "HvAGLYN4kgw",
+            "vC5J1-ZUP3c",
+            "jez9gt5_mek",
+            "xLdILDe46go",
+            "drECYQy_4Hs",
+            "mXut65FT-OY",
+            "asotVIhOz1w",
+            "tDWQQGj8PmA",
+            "2VwnokuNfHo",
+            "Pzq2vd5PyJ4",
+            "_Dqx4Ufx930",
+            "jy6pl18T_-4",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-bebop",
+      "kind": "hero",
+      "canonical": "Bebop",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 9,
+          "evidence_uploads": [
+            "1lVgueus0I8",
+            "YJZPzvx6a14",
+            "_fkLoUApQD8",
+            "drECYQy_4Hs",
+            "Pzq2vd5PyJ4",
+            "muC7Z1WCj9w"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-calico",
+      "kind": "hero",
+      "canonical": "Calico",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 4,
+          "evidence_uploads": [
+            "_fkLoUApQD8",
+            "muC7Z1WCj9w"
+          ]
+        },
+        "base.en": {
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hero-haze",
+      "kind": "hero",
+      "canonical": "Haze",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "Hayes",
+          "observed_count": 15,
+          "evidence_uploads": [
+            "AYdnuscRMu8",
+            "YJZPzvx6a14",
+            "0nZ0Ja7hAZ0",
+            "cb8M_3vuxbs",
+            "mXut65FT-OY",
+            "tDWQQGj8PmA",
+            "LsZC-QKKHk0",
+            "2VwnokuNfHo",
+            "_Dqx4Ufx930",
+            "jy6pl18T_-4",
+            "3Dc6Oxowf1Q",
+            "muC7Z1WCj9w"
+          ]
+        },
+        {
+          "model": "base.en",
+          "form": "Hayes",
+          "observed_count": 9,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 19,
+          "evidence_uploads": [
+            "AYdnuscRMu8",
+            "YJZPzvx6a14",
+            "1Oz0s4v8sK4",
+            "0nZ0Ja7hAZ0",
+            "mXut65FT-OY",
+            "LsZC-QKKHk0",
+            "x3C83El8lb0",
+            "Pzq2vd5PyJ4",
+            "_Dqx4Ufx930",
+            "jy6pl18T_-4",
+            "3Dc6Oxowf1Q",
+            "8h2c7_ihjgo",
+            "muC7Z1WCj9w"
+          ]
+        },
+        "base.en": {
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      },
+      "note": "Hayes is the observed wrong form for Haze in the checked uploads."
+    },
+    {
+      "id": "hero-ivy",
+      "kind": "hero",
+      "canonical": "Ivy",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 31,
+          "evidence_uploads": [
+            "TpAEQXPmDRw",
+            "1lVgueus0I8",
+            "YJZPzvx6a14",
+            "TRjhbiMtClE",
+            "HvAGLYN4kgw",
+            "_fkLoUApQD8",
+            "mXut65FT-OY",
+            "LsZC-QKKHk0",
+            "2VwnokuNfHo",
+            "Pzq2vd5PyJ4",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 2,
+          "evidence_uploads": [
+            "TpAEQXPmDRw"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hero-kelvin",
+      "kind": "hero",
+      "canonical": "Kelvin",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 9,
+          "evidence_uploads": [
+            "YJZPzvx6a14",
+            "mXut65FT-OY",
+            "tDWQQGj8PmA",
+            "x3C83El8lb0",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-lady-geist",
+      "kind": "hero",
+      "canonical": "Lady Geist",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "Lady guys",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        },
+        {
+          "model": "base.en",
+          "form": "Lady guys",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 4,
+          "evidence_uploads": [
+            "1lVgueus0I8",
+            "cb8M_3vuxbs"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      },
+      "note": "Lady guys is the observed wrong form for Lady Geist."
+    },
+    {
+      "id": "hero-lash",
+      "kind": "hero",
+      "canonical": "Lash",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 34,
+          "evidence_uploads": [
+            "1lVgueus0I8",
+            "YJZPzvx6a14",
+            "1Oz0s4v8sK4",
+            "AoeEsp60b9M",
+            "TRjhbiMtClE",
+            "rA6a2AUOQes",
+            "_fkLoUApQD8",
+            "hfdikObY_EA",
+            "asotVIhOz1w",
+            "LsZC-QKKHk0",
+            "vIkbJx3YPa4",
+            "2VwnokuNfHo",
+            "Pzq2vd5PyJ4",
+            "jy6pl18T_-4",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-mcginnis",
+      "kind": "hero",
+      "canonical": "McGinnis",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "McGinnas",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 25,
+          "evidence_uploads": [
+            "NpuxcJBZdjY",
+            "1lVgueus0I8",
+            "1Oz0s4v8sK4",
+            "0nZ0Ja7hAZ0",
+            "drECYQy_4Hs",
+            "mXut65FT-OY",
+            "Pzq2vd5PyJ4",
+            "_Dqx4Ufx930"
+          ]
+        },
+        "base.en": {
+          "observed_count": 2,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      },
+      "note": "Base.en fixes McGinnas to McGinnis in the checked upload."
+    },
+    {
+      "id": "hero-paradox",
+      "kind": "hero",
+      "canonical": "Paradox",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 6,
+          "evidence_uploads": [
+            "YJZPzvx6a14",
+            "8SNcIRlAMqU",
+            "vC5J1-ZUP3c",
+            "xLdILDe46go",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-seven",
+      "kind": "hero",
+      "canonical": "Seven",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 19,
+          "evidence_uploads": [
+            "5gvx3CDutJY",
+            "YJZPzvx6a14",
+            "0nZ0Ja7hAZ0",
+            "HvAGLYN4kgw",
+            "JDsbkr6YQKY",
+            "mXut65FT-OY",
+            "tDWQQGj8PmA",
+            "LsZC-QKKHk0",
+            "Pzq2vd5PyJ4",
+            "_Dqx4Ufx930",
+            "jy6pl18T_-4",
+            "muC7Z1WCj9w"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-trapper",
+      "kind": "hero",
+      "canonical": "Trapper",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 4,
+          "evidence_uploads": [
+            "AYdnuscRMu8",
+            "x3C83El8lb0",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-warden",
+      "kind": "hero",
+      "canonical": "Warden",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 11,
+          "evidence_uploads": [
+            "5gvx3CDutJY",
+            "YJZPzvx6a14",
+            "LsZC-QKKHk0",
+            "Pzq2vd5PyJ4",
+            "jy6pl18T_-4",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-wraith",
+      "kind": "hero",
+      "canonical": "Wraith",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 12,
+          "evidence_uploads": [
+            "YJZPzvx6a14",
+            "8SNcIRlAMqU",
+            "AoeEsp60b9M",
+            "YGAO2x-Ohxg",
+            "HvAGLYN4kgw",
+            "xLdILDe46go",
+            "mXut65FT-OY",
+            "LsZC-QKKHk0",
+            "Pzq2vd5PyJ4",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-wrecker",
+      "kind": "hero",
+      "canonical": "Wrecker",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "Racker",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "TpAEQXPmDRw"
+          ]
+        },
+        {
+          "model": "base.en",
+          "form": "record",
+          "observed_count": 2,
+          "evidence_uploads": [
+            "AYdnuscRMu8",
+            "TpAEQXPmDRw"
+          ],
+          "context_before": "We are ",
+          "context_after": " ",
+          "evidence_quote": "We are record",
+          "apply_scope": "base.en comparison only, phrase guard required",
+          "correction_replacement": "Wrecker"
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      },
+      "note": "Racker is the tiny.en wrong form. Base.en says record only in the phrase We are record."
+    },
+    {
+      "id": "hero-yamato",
+      "kind": "hero",
+      "canonical": "Yamato",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 15,
+          "evidence_uploads": [
+            "KJM1DpsDJXw",
+            "YJZPzvx6a14",
+            "8SNcIRlAMqU",
+            "xLdILDe46go",
+            "drECYQy_4Hs",
+            "LsZC-QKKHk0",
+            "3Dc6Oxowf1Q"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "weapon-soul-rebirth",
+      "kind": "weapon",
+      "canonical": "Soul Rebirth",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "soul rebirth",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "TpAEQXPmDRw"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        },
+        "base.en": {
+          "observed_count": 2,
+          "evidence_uploads": [
+            "TpAEQXPmDRw"
+          ]
+        }
+      },
+      "note": "Lowercase form is the only observed wrong form."
+    },
+    {
+      "id": "weapon-ricochet",
+      "kind": "weapon",
+      "canonical": "Ricochet",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "ricochet",
+          "observed_count": 10,
+          "evidence_uploads": [
+            "AYdnuscRMu8",
+            "LsZC-QKKHk0",
+            "Pzq2vd5PyJ4",
+            "3Dc6Oxowf1Q",
+            "8h2c7_ihjgo",
+            "muC7Z1WCj9w"
+          ]
+        },
+        {
+          "model": "base.en",
+          "form": "ricochet",
+          "observed_count": 2,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 5,
+          "evidence_uploads": [
+            "F3sMW_DGdA0",
+            "drECYQy_4Hs",
+            "8h2c7_ihjgo"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      },
+      "note": "Lowercase form is the only observed wrong form."
+    },
+    {
+      "id": "weapon-frostburn",
+      "kind": "weapon",
+      "canonical": "Frostburn",
+      "wrong_forms": [
+        {
+          "model": "tiny.en",
+          "form": "frostburn",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        },
+        {
+          "model": "base.en",
+          "form": "frostburn",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "AYdnuscRMu8"
+          ]
+        }
+      ],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      },
+      "note": "Lowercase form is the only observed wrong form."
+    }
+  ]
+}
