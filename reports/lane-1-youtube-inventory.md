@@ -1,31 +1,57 @@
 # Lane 1: YouTube upload inventory
 
-Date: 2026-12-30. Author: Thalia (she and her). Ticket: T-THALIA-0001.
+## Evidence rows
+
+| Id | Kind | Detail |
+| --- | --- | --- |
+| E1 | observed evidence | corpus/youtube-index.json summary |
+| E2 | observed evidence | corpus/youtube-index.json earliest Deadlock record |
+| E3 | observed evidence | corpus/youtube-index.json counts by kind |
+| E4 | observed evidence | probes/T-THALIA-0001/youtube-index.write-receipt.json |
+| E5 | observed evidence | probes/T-THALIA-0001/prose-gate-report.json |
+| E6 | open question | owner 526 upload list |
+| E7 | observed evidence | corpus/youtube-index.json method |
+| E8 | observed evidence | corpus/youtube-index.json classification rule |
 
 ## Result
 
-- Declared uploads on @alacripose: 526.
-- Public uploads observed in the preview browser: 524.
-- Coverage: 524 of 526. Two uploads are not visible to the signed-out preview session. No rows were made up for them.
-- Deadlock rows: 355. Other rows: 169.
-- By kind: video 413 rows with 287 Deadlock and 126 other; short 60 rows with 53 Deadlock and 7 other; stream 51 rows with 15 Deadlock and 36 other.
-- Earliest Deadlock upload: "Deadlock stream", id 5gvx3CDutJY, date 2024-08-23, published at 2024-08-23T22:59:14-07:00, duration 4:12:20, https://www.youtube.com/watch?v=5gvx3CDutJY.
+- Total rows: 526 [E1].
+- Observed public uploads: 524 [E1].
+- Explicit not visible rows: 2 [E1].
+- Deadlock rows: 354 [E1].
+- Other rows: 169 [E1].
+- Unclear rows: 1 [E1].
+- Modded Deadlock rows: 3 [E1].
+- Earliest Deadlock upload date: 2024-08-23 [E2].
+- Earliest Deadlock upload: Deadlock stream, id `5gvx3CDutJY` [E2].
+- Earliest Deadlock duration: 4:12:20 [E2].
+- Video rows: 408 total, 282 Deadlock, 125 other, 1 unclear [E3].
+- Short rows: 60 total, 53 Deadlock, 7 other [E3].
+- Stream rows: 56 total, 19 Deadlock, 37 other [E3].
+- Unknown-kind rows: 2 not visible [E3].
 
 ## Method
 
-The preview browser read the public Videos, Shorts and Live tabs of https://www.youtube.com/@alacripose. Upload dates, durations and descriptions came from the public YouTube player metadata endpoint. The read was signed out.
+I read the public Videos, Shorts and Live tabs of `@alacripose` in the signed-out preview browser [E7].
+I read upload dates, durations and descriptions from the YouTube player metadata endpoint [E7].
+I read thumbnails for numeric-titled rows and Rock and stone [E7].
 
-The classification rule marks a row Deadlock when it is a Deadlock match, highlight or stream. A row is other when it is another game, a mod showcase, an outro or a non-game short. Video rows before 2024-08-23 are other. Mod words, skin, showcase, mod download and similar terms in the title or description mark other. Empulse, d.va and other game names mark other. Shorts with another game name mark other.
+## Classification
 
-The index holds 33 mod showcase rows marked other, 117 other-game rows, 7 pre-Deadlock video rows, 11 other streams, 1 outro and 1 non-game short.
+Deadlock rows mean Deadlock match, highlight or stream gameplay [E8].
+Modded Deadlock gameplay stays in the corpus with `modded` set true [E8].
+Mod showcases and other games stay other [E8].
 
-## Evidence
-
-- `corpus/youtube-index.json` holds 524 rows. Door write digest: blake3:6c6320831679e23c167b3310b170f3fb7f49e407a0f9106dd4667da157ac39e8.
-- Each row has id, title, date, published_at, duration, duration_seconds, kind, URL, class, reason and a blake3 row digest.
-- Office lane receipts: `probes/T-THALIA-0001/youtube-index.write-receipt.json`, `probes/T-THALIA-0001/ticket-amend-receipt.json`.
+Unclear rows stay out of the corpus [E8].
+The 2026 numeric-titled VODs use kind stream [E8].
+Shorts count in the 526 [E8].
 
 ## Open
 
-- Two declared uploads remain unseen. Buffy's upload list or an owner session is needed for the 526-row cross-check.
-- The prose gate did not run. Lane 1 did not start transcripts, Twitch, TikTok, replay or viewer work.
+Two not visible rows await the owner list [E6].
+The owner list will replace those rows with real rows [E6].
+
+## Prose gate
+
+The family prose gate ran on the lane report [E5].
+Findings count: 0 [E5].
