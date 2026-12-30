@@ -23,7 +23,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 47,
+          "observed_count": 49,
           "evidence_uploads": [
             "5gvx3CDutJY",
             "KJM1DpsDJXw",
@@ -43,7 +43,9 @@
             "Pzq2vd5PyJ4",
             "_Dqx4Ufx930",
             "jy6pl18T_-4",
-            "3Dc6Oxowf1Q"
+            "3Dc6Oxowf1Q",
+            "_P4ptvHcw1E",
+            "3fkdeh60FQo"
           ]
         },
         "base.en": {
@@ -59,14 +61,15 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 9,
+          "observed_count": 12,
           "evidence_uploads": [
             "1lVgueus0I8",
             "YJZPzvx6a14",
             "_fkLoUApQD8",
             "drECYQy_4Hs",
             "Pzq2vd5PyJ4",
-            "muC7Z1WCj9w"
+            "muC7Z1WCj9w",
+            "7ryHFUFd0Io"
           ]
         },
         "base.en": {
@@ -82,10 +85,12 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 4,
+          "observed_count": 7,
           "evidence_uploads": [
             "_fkLoUApQD8",
-            "muC7Z1WCj9w"
+            "muC7Z1WCj9w",
+            "_P4ptvHcw1E",
+            "7ryHFUFd0Io"
           ]
         },
         "base.en": {
@@ -104,7 +109,7 @@
         {
           "model": "tiny.en",
           "form": "Hayes",
-          "observed_count": 15,
+          "observed_count": 16,
           "evidence_uploads": [
             "AYdnuscRMu8",
             "YJZPzvx6a14",
@@ -117,7 +122,8 @@
             "_Dqx4Ufx930",
             "jy6pl18T_-4",
             "3Dc6Oxowf1Q",
-            "muC7Z1WCj9w"
+            "muC7Z1WCj9w",
+            "7ryHFUFd0Io"
           ]
         },
         {
@@ -131,7 +137,7 @@
       ],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 19,
+          "observed_count": 21,
           "evidence_uploads": [
             "AYdnuscRMu8",
             "YJZPzvx6a14",
@@ -145,7 +151,8 @@
             "jy6pl18T_-4",
             "3Dc6Oxowf1Q",
             "8h2c7_ihjgo",
-            "muC7Z1WCj9w"
+            "muC7Z1WCj9w",
+            "81G8v-pGXuM"
           ]
         },
         "base.en": {
@@ -164,7 +171,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 31,
+          "observed_count": 32,
           "evidence_uploads": [
             "TpAEQXPmDRw",
             "1lVgueus0I8",
@@ -176,7 +183,8 @@
             "LsZC-QKKHk0",
             "2VwnokuNfHo",
             "Pzq2vd5PyJ4",
-            "3Dc6Oxowf1Q"
+            "3Dc6Oxowf1Q",
+            "J05vz2QnpCI"
           ]
         },
         "base.en": {
@@ -253,7 +261,7 @@
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 34,
+          "observed_count": 38,
           "evidence_uploads": [
             "1lVgueus0I8",
             "YJZPzvx6a14",
@@ -269,7 +277,11 @@
             "2VwnokuNfHo",
             "Pzq2vd5PyJ4",
             "jy6pl18T_-4",
-            "3Dc6Oxowf1Q"
+            "3Dc6Oxowf1Q",
+            "9zZE8DQkQEQ",
+            "KsgOzI0plcU",
+            "-3pBw5cQsQo",
+            "jGD5ocW3g-I"
           ]
         },
         "base.en": {
@@ -290,11 +302,19 @@
           "evidence_uploads": [
             "AYdnuscRMu8"
           ]
+        },
+        {
+          "model": "tiny.en",
+          "form": "McGinnish",
+          "observed_count": 1,
+          "evidence_uploads": [
+            "_P4ptvHcw1E"
+          ]
         }
       ],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 25,
+          "observed_count": 27,
           "evidence_uploads": [
             "NpuxcJBZdjY",
             "1lVgueus0I8",
@@ -303,7 +323,9 @@
             "drECYQy_4Hs",
             "mXut65FT-OY",
             "Pzq2vd5PyJ4",
-            "_Dqx4Ufx930"
+            "_Dqx4Ufx930",
+            "KsgOzI0plcU",
+            "_P4ptvHcw1E"
           ]
         },
         "base.en": {
@@ -313,7 +335,35 @@
           ]
         }
       },
-      "note": "Base.en fixes McGinnas to McGinnis in the checked upload."
+      "note": "Base.en fixes McGinnas to McGinnis in the checked upload. Batch 4 adds tiny.en McGinnish."
+    },
+    {
+      "id": "hero-mirage",
+      "kind": "hero",
+      "canonical": "Mirage",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 26,
+          "evidence_uploads": [
+            "1Oz0s4v8sK4",
+            "0nZ0Ja7hAZ0",
+            "xraQ6VDVXzY",
+            "hfdikObY_EA",
+            "drECYQy_4Hs",
+            "LsZC-QKKHk0",
+            "Pzq2vd5PyJ4",
+            "_Dqx4Ufx930",
+            "3Dc6Oxowf1Q",
+            "8h2c7_ihjgo",
+            "r4gUvw6GnaQ"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
     },
     {
       "id": "hero-paradox",
@@ -338,13 +388,36 @@
       }
     },
     {
+      "id": "hero-pocket",
+      "kind": "hero",
+      "canonical": "Pocket",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 12,
+          "evidence_uploads": [
+            "YJZPzvx6a14",
+            "JDsbkr6YQKY",
+            "drECYQy_4Hs",
+            "Pzq2vd5PyJ4",
+            "muC7Z1WCj9w",
+            "KsgOzI0plcU"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
       "id": "hero-seven",
       "kind": "hero",
       "canonical": "Seven",
       "wrong_forms": [],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 19,
+          "observed_count": 20,
           "evidence_uploads": [
             "5gvx3CDutJY",
             "YJZPzvx6a14",
@@ -357,7 +430,40 @@
             "Pzq2vd5PyJ4",
             "_Dqx4Ufx930",
             "jy6pl18T_-4",
-            "muC7Z1WCj9w"
+            "muC7Z1WCj9w",
+            "7ryHFUFd0Io"
+          ]
+        },
+        "base.en": {
+          "observed_count": 0,
+          "evidence_uploads": []
+        }
+      }
+    },
+    {
+      "id": "hero-shiv",
+      "kind": "hero",
+      "canonical": "Shiv",
+      "wrong_forms": [],
+      "observed_canonical": {
+        "tiny.en": {
+          "observed_count": 24,
+          "evidence_uploads": [
+            "KJM1DpsDJXw",
+            "1lVgueus0I8",
+            "YJZPzvx6a14",
+            "1Oz0s4v8sK4",
+            "0nZ0Ja7hAZ0",
+            "_fkLoUApQD8",
+            "drECYQy_4Hs",
+            "LsZC-QKKHk0",
+            "vIkbJx3YPa4",
+            "x3C83El8lb0",
+            "Pzq2vd5PyJ4",
+            "_Dqx4Ufx930",
+            "3Dc6Oxowf1Q",
+            "8h2c7_ihjgo",
+            "eHkcuTj0Rjo"
           ]
         },
         "base.en": {
@@ -557,11 +663,12 @@
       ],
       "observed_canonical": {
         "tiny.en": {
-          "observed_count": 5,
+          "observed_count": 6,
           "evidence_uploads": [
             "F3sMW_DGdA0",
             "drECYQy_4Hs",
-            "8h2c7_ihjgo"
+            "8h2c7_ihjgo",
+            "81G8v-pGXuM"
           ]
         },
         "base.en": {

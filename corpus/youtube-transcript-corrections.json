@@ -5,12 +5,13 @@
   "checked_glossary_only": true,
   "model_applied": "tiny.en",
   "summary": {
-    "total_corrections": 30,
-    "rows_changed": 15,
+    "total_corrections": 32,
+    "rows_changed": 17,
     "changed_upload_ids": [
       "0nZ0Ja7hAZ0",
       "2VwnokuNfHo",
       "3Dc6Oxowf1Q",
+      "7ryHFUFd0Io",
       "8h2c7_ihjgo",
       "AYdnuscRMu8",
       "LsZC-QKKHk0",
@@ -18,6 +19,7 @@
       "TpAEQXPmDRw",
       "YJZPzvx6a14",
       "_Dqx4Ufx930",
+      "_P4ptvHcw1E",
       "cb8M_3vuxbs",
       "jy6pl18T_-4",
       "mXut65FT-OY",
@@ -27,9 +29,9 @@
     "by_glossary_id": {
       "hero-wrecker": 1,
       "weapon-soul-rebirth": 1,
-      "hero-haze": 15,
+      "hero-haze": 16,
       "weapon-ricochet": 10,
-      "hero-mcginnis": 1,
+      "hero-mcginnis": 2,
       "hero-lady-geist": 1,
       "weapon-frostburn": 1
     },
@@ -455,6 +457,34 @@
       "count": 1,
       "context_before": "There's only one thing that counters ",
       "context_after": ", metal skin."
+    },
+    {
+      "upload_id": "_P4ptvHcw1E",
+      "model": "tiny.en",
+      "segment_index": 29,
+      "start_ms": 1246530,
+      "end_ms": 1253610,
+      "glossary_id": "hero-mcginnis",
+      "kind": "hero",
+      "replaced": "McGinnish",
+      "replacement": "McGinnis",
+      "count": 1,
+      "context_before": "Careful, ",
+      "context_after": "."
+    },
+    {
+      "upload_id": "7ryHFUFd0Io",
+      "model": "tiny.en",
+      "segment_index": 839,
+      "start_ms": 24749670,
+      "end_ms": 24751110,
+      "glossary_id": "hero-haze",
+      "kind": "hero",
+      "replaced": "Hayes",
+      "replacement": "Haze",
+      "count": 1,
+      "context_before": "And now I'm sorry, ",
+      "context_after": "."
     }
   ]
 }

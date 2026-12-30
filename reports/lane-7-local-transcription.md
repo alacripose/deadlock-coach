@@ -20,22 +20,25 @@
 | E14 | observed evidence | `corpus/deadlock-name-glossary.json` |
 | E15 | observed evidence | `corpus/youtube-transcript-corrections.json` |
 | E16 | observed evidence | `corpus/youtube-transcript-comparison-AYdnuscRMu8-base.en.json` and `corpus/youtube-transcript-comparison-TpAEQXPmDRw-base.en.json` |
+| E17 | observed evidence | `F:/Documents/civilians/contracts/development_contract.md` rev 1.2 digest `blake3:ac4a8497980eeeb4cd2729784f65b8a3853363dd39731a3986c92a2a97ec6c81` |
+| E18 | observed evidence | `probes/T-THALIA-0001/lane7-work/transcripts-batch4.jsonl` |
 
 ## Result
 
-- Batches: three sequential batches of 20 [E1].
-- Uploads transcribed: 60 of 60 [E1].
+- Contract: `F:/Documents/civilians/contracts/development_contract.md` rev 1.2 `blake3:ac4a8497980eeeb4cd2729784f65b8a3853363dd39731a3986c92a2a97ec6c81` [E17].
+- Batches: four sequential batches of 20 [E1].
+- Uploads transcribed: 80 of 80 [E1].
 - Skipped uploads: 0 [E1].
 - Transcription errors: 0 [E1].
-- Audio hours total: 191.2870 [E1].
-- Transcription wall time total: 55.70 minutes [E1].
+- Audio hours total: 213.6346 [E1].
+- Transcription wall time total: 62.11 minutes [E1].
 - Minutes per audio hour: 0.291 [E1].
-- Realtime factor: 206.1 times audio speed [E1].
-- Download time total: 59.78 minutes [E1].
-- Total wall time with download: 115.48 minutes [E1].
-- Transcript segments total: 20,164 [E1].
-- Transcript characters total after checked glossary corrections: 655,837 [E1].
-- Checked glossary corrections: 30 across 15 uploads [E1].
+- Realtime factor: 206.4 times audio speed [E1].
+- Download time total: 65.24 minutes [E1].
+- Total wall time with download: 127.35 minutes [E1].
+- Transcript segments total: 22,360 [E1].
+- Transcript characters total after checked glossary corrections: 726,610 [E1].
+- Checked glossary corrections: 32 across 17 uploads [E1].
 - Per-upload rate range: 0.161 to 1.751 minutes per audio hour [E1].
 - Model: `tiny.en` on CPU int8 with 16 threads [E1].
 - Chunk size: 900 seconds [E1].
@@ -48,11 +51,12 @@
 | 1 | 20 | 53.0279 | 1008.872 | 0.317 | 856.627 | 1865.499 | 6,344 | 207,739 | 0 | 0 |
 | 2 | 20 | 32.0632 | 487.569 | 0.253 | 362.836 | 850.405 | 2,682 | 85,820 | 0 | 0 |
 | 3 | 20 | 106.1959 | 1845.479 | 0.290 | 2367.298 | 4212.777 | 11,138 | 362,291 | 0 | 0 |
-| Total | 60 | 191.2870 | 3341.920 | 0.291 | 3586.761 | 6928.681 | 20,164 | 655,837 | 0 | 0 |
+| 4 | 20 | 22.3476 | 384.936 | 0.287 | 327.406 | 712.342 | 2,196 | 70,775 | 0 | 0 |
+| Total | 80 | 213.6346 | 3726.856 | 0.291 | 3914.167 | 7641.023 | 22,360 | 726,610 | 0 | 0 |
 
-Batch 3 ran at 0.290 minutes per audio hour [E1].
-Batch 3 transcribed 106.1959 audio hours in 30.76 minutes [E1].
-The running total is 60 of 239 no-caption uploads and 191.2870 audio hours [E1].
+Batch 4 ran at 0.287 minutes per audio hour [E1].
+Batch 4 transcribed 22.3476 audio hours in 6.42 minutes [E1].
+The running total is 80 of 239 no-caption uploads and 213.6346 audio hours [E1].
 
 ## Per-batch timing tables
 
@@ -131,6 +135,31 @@ The running total is 60 of 239 no-caption uploads and 191.2870 audio hours [E1].
 | `8h2c7_ihjgo` | 3:41:49 | 59.773 | 0.269 | 72.743 | 240 | transcribed |
 | `muC7Z1WCj9w` | 7:24:13 | 113.040 | 0.254 | 127.051 | 371 | transcribed |
 
+### Batch 4
+
+| Id | Audio | Transcribe s | Minutes per audio hour | Download s | Segments | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `DyZEbmbS6tA` | 1:07:55 | 18.787 | 0.277 | 9.780 | 88 | transcribed |
+| `9zZE8DQkQEQ` | 0:52:53 | 12.554 | 0.237 | 9.321 | 78 | transcribed |
+| `J05vz2QnpCI` | 0:48:12 | 10.152 | 0.211 | 6.323 | 38 | transcribed |
+| `kC4LxCVZeIU` | 0:01:00 | 0.505 | 0.504 | 1.722 | 3 | transcribed |
+| `eHkcuTj0Rjo` | 1:03:47 | 12.054 | 0.189 | 10.099 | 26 | transcribed |
+| `DnSFJidLuqQ` | 0:49:35 | 13.734 | 0.277 | 8.013 | 63 | transcribed |
+| `KsgOzI0plcU` | 0:44:28 | 20.190 | 0.454 | 8.552 | 194 | transcribed |
+| `-3pBw5cQsQo` | 0:45:43 | 12.556 | 0.275 | 7.162 | 85 | transcribed |
+| `r4gUvw6GnaQ` | 0:34:33 | 10.242 | 0.296 | 5.110 | 71 | transcribed |
+| `_P4ptvHcw1E` | 0:40:52 | 13.619 | 0.333 | 5.935 | 104 | transcribed |
+| `A1krQVLbfg8` | 0:00:35 | 0.462 | 0.790 | 1.627 | 2 | transcribed |
+| `jGD5ocW3g-I` | 0:19:24 | 3.947 | 0.203 | 3.822 | 10 | transcribed |
+| `-LsZhreRZJs` | 4:27:54 | 62.563 | 0.234 | 66.754 | 290 | transcribed |
+| `3fkdeh60FQo` | 0:56:04 | 17.095 | 0.305 | 10.366 | 82 | transcribed |
+| `rfW26pRSO34` | 0:00:40 | 0.452 | 0.669 | 1.813 | 1 | transcribed |
+| `7ryHFUFd0Io` | 7:18:30 | 143.095 | 0.326 | 145.585 | 844 | transcribed |
+| `81G8v-pGXuM` | 0:51:19 | 19.820 | 0.386 | 10.696 | 134 | transcribed |
+| `23RaTT6lbps` | 0:00:20 | 0.098 | 0.294 | 1.749 | 0 | transcribed |
+| `AnCERM0ziYM` | 0:29:18 | 7.241 | 0.247 | 8.019 | 55 | transcribed |
+| `ZNQIp6RJMlI` | 0:27:48 | 5.770 | 0.208 | 4.958 | 28 | transcribed |
+
 ## No-caption duration measurement
 
 - No-caption uploads measured: 239 [E7].
@@ -141,23 +170,24 @@ The running total is 60 of 239 no-caption uploads and 191.2870 audio hours [E1].
 - Batch 1 audio hours: 53.0281 [E7].
 - Batch 2 audio hours: 32.0631 [E7].
 - Batch 3 audio hours: 106.1961 [E7].
-- Remaining 179 audio hours: 473.4969 [E7].
-- Measured rate basis: 60 uploads in batches 1, 2 and 3 [E7].
-- Estimated transcription for all 239: 193.57 minutes [E7].
-- Estimated transcription hours for all 239: 3.23 hours [E7].
-- Estimated download for all 239: 207.75 minutes [E7].
-- Estimated total wall for all 239: 401.32 minutes [E7].
-- Estimated total wall hours for all 239: 6.69 hours [E7].
-- Estimated transcription for remaining 179: 137.87 minutes [E7].
-- Estimated total wall for remaining 179: 285.85 minutes [E7].
+- Batch 4 audio hours: 22.3472 [E7].
+- Remaining 159 audio hours: 451.1497 [E7].
+- Measured rate basis: 80 uploads in batches 1, 2, 3 and 4 [E7].
+- Estimated transcription for all 239: 193.29 minutes [E7].
+- Estimated transcription hours for all 239: 3.22 hours [E7].
+- Estimated download for all 239: 203.00 minutes [E7].
+- Estimated total wall for all 239: 396.29 minutes [E7].
+- Estimated total wall hours for all 239: 6.61 hours [E7].
+- Estimated transcription for remaining 159: 131.17 minutes [E7].
+- Estimated total wall for remaining 159: 268.94 minutes [E7].
 
 The 239 no-caption uploads sum to 664.7842 audio hours [E7].
-The 60-upload measured rate is 0.2912 transcription minutes per audio hour [E7].
-The remaining 179 uploads hold 473.4969 audio hours [E7].
+The 80-upload measured rate is 0.2908 transcription minutes per audio hour [E7].
+The remaining 159 uploads hold 451.1497 audio hours [E7].
 
-The remaining 179 uploads need about 137.87 transcription minutes [E7].
-Their sequential wall estimate is 285.85 minutes, or 4.76 hours [E7].
-The all-239 estimate is 193.57 transcription minutes and 401.32 sequential wall minutes [E7].
+The remaining 159 uploads need about 131.17 transcription minutes [E7].
+Their sequential wall estimate is 268.94 minutes, or 4.48 hours [E7].
+The all-239 estimate is 193.29 transcription minutes and 396.29 sequential wall minutes [E7].
 
 ## base.en comparison
 
@@ -184,12 +214,12 @@ Neither file sits in `corpus/youtube-transcripts.json` or any corpus row [E16].
 ## Checked glossary and correction pass
 
 - Glossary schema: `deadlock-coach-name-glossary-1` [E14].
-- Checked hero rows: 16 [E14].
+- Checked hero rows: 19 [E14].
 - Checked weapon rows: 3 [E14].
-- Wrong form rows: 12 [E14].
-- `tiny.en` wrong forms count: 7 [E14].
+- Wrong form rows: 13 [E14].
+- `tiny.en` wrong forms count: 8 [E14].
 - `base.en` wrong forms count: 5 [E14].
-- Corrections applied: 30 across 15 uploads [E15].
+- Corrections applied: 32 across 17 uploads [E15].
 - Correction model applied: `tiny.en` [E15].
 - Base comparison transcripts corrected: false [E15].
 
@@ -199,11 +229,12 @@ No correction guesses a name outside the checked glossary [E14].
 
 | Model | Wrong form | Correct name | Glossary row | Observed count |
 | --- | --- | --- | --- | --- |
-| `tiny.en` | `Hayes` | `Haze` | `hero-haze` | 15 |
+| `tiny.en` | `Hayes` | `Haze` | `hero-haze` | 16 |
 | `base.en` | `Hayes` | `Haze` | `hero-haze` | 9 |
 | `tiny.en` | `Lady guys` | `Lady Geist` | `hero-lady-geist` | 1 |
 | `base.en` | `Lady guys` | `Lady Geist` | `hero-lady-geist` | 1 |
 | `tiny.en` | `McGinnas` | `McGinnis` | `hero-mcginnis` | 1 |
+| `tiny.en` | `McGinnish` | `McGinnis` | `hero-mcginnis` | 1 |
 | `tiny.en` | `Racker` | `Wrecker` | `hero-wrecker` | 1 |
 | `base.en` | `record` | `Wrecker` | `hero-wrecker` | 2 |
 | `tiny.en` | `soul rebirth` | `Soul Rebirth` | `weapon-soul-rebirth` | 1 |
@@ -244,6 +275,8 @@ No correction guesses a name outside the checked glossary [E14].
 | `muC7Z1WCj9w` | `tiny.en` | 271 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `muC7Z1WCj9w` | `tiny.en` | 284 | `ricochet` | `Ricochet` | `weapon-ricochet` |
 | `muC7Z1WCj9w` | `tiny.en` | 355 | `Hayes` | `Haze` | `hero-haze` |
+| `_P4ptvHcw1E` | `tiny.en` | 29 | `McGinnish` | `McGinnis` | `hero-mcginnis` |
+| `7ryHFUFd0Io` | `tiny.en` | 839 | `Hayes` | `Haze` | `hero-haze` |
 
 ## Skip rule
 
@@ -251,14 +284,14 @@ I check caption tracks before download and after download for each upload [E4].
 
 I skip an upload if a manual or automatic language track appears [E4].
 I record status `skipped` for that upload [E4].
-Skipped count for batches 1 to 3: 0 [E1].
+Skipped count for batches 1 to 4: 0 [E1].
 
-No upload triggered the skip rule in batches 1 to 3 [E1].
+No upload triggered the skip rule in batches 1 to 4 [E1].
 
 ## Method
 
-I selected the 60 earliest Deadlock uploads with `caption_status` `no-captions` from `corpus/youtube-captions.json` [E2].
-I split them into three sequential batches of 20 [E1].
+I selected the 80 earliest Deadlock uploads with `caption_status` `no-captions` from `corpus/youtube-captions.json` [E2].
+I split them into four sequential batches of 20 [E1].
 I downloaded audio one video at a time with yt-dlp 2026.12.12 and a visitor token [E4].
 
 I decoded audio with ffmpeg 8.1.1 to 16 kHz mono PCM in 900-second chunks [E4].
@@ -275,9 +308,9 @@ I deleted each audio file after transcription and stored time-segment transcript
 
 ## Limits
 
-The 60 transcriptions cover 191.2870 of 664.7842 no-caption audio hours [E7].
-The remaining 179 no-caption uploads stay unrun until Buffy confirms the next slice [E7].
-The estimate uses the measured 60-upload rate and carries download variance [E7].
+The 80 transcriptions cover 213.6346 of 664.7842 no-caption audio hours [E7].
+The remaining 159 no-caption uploads stay unrun until Buffy confirms the next slice [E7].
+The estimate uses the measured 80-upload rate and carries download variance [E7].
 
 The 2-upload `base.en` test is a small check, not a survey [E9].
 `base.en` remains wrong on some hero names in this sample [E9].
